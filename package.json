@@ -1,0 +1,23 @@
+{
+  "name": "project-name",
+  "version": "1.0.0",
+  "description": "Add Description ",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo \"Abriendo proyecto en el navegador...\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RyanLakee/Project-Name.git"
+  },
+  "keywords": [
+    "Add",
+    "After..."
+  ],
+  "author": "RyanLakee",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/RyanLakee/Project-Name/issues"
+  },
+  "homepage": "https://github.com/RyanLakee/Project-Name#readme"
+}
